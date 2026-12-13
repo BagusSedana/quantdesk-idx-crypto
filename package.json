@@ -1,0 +1,14 @@
+{
+  "name": "quantdesk-idx-crypto",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QuantDesk ID — Open-source Live IDX Stocks & Crypto Smart Money Concepts (SMC) Screener, Backtester & Light SaaS Terminal (Zero API Key, Zero Dependencies).",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "scan:idx": "node src/cli/scanner.mjs --market IDX --range 1y",
+    "scan:crypto": "node src/cli/scanner.mjs --market CRYPTO --range 1y",
+    "scan:bbca": "node src/cli/scanner.mjs --ticker BBCA.JK --range 1y --export-prompt"
+  },
+  "license": "MIT"
+}
